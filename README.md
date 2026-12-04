@@ -53,7 +53,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn streamlit
 ### B. Run The App
     bash 
 python -m streamlit run app.py
-Then open http://localhost:8501 in your browser.
+Then open https://loan-approval-predictor-eswjnkezxcmrgtmhyktah6.streamlit.app/ in your browser.
 
 C. Try It
 Type Income = 80, Spending = 80 -> BLUE - BEST Customer
